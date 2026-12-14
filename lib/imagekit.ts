@@ -4,7 +4,7 @@ import { getUploadAuthParams } from "@imagekit/next/server"
 
 // Server-only: holds the private key, which signs uploads and private-file URLs
 const privateKey = process.env.IMAGEKIT_PRIVATE_KEY!
-const publicKey = process.env.IMAGEKIT_PUBLIC_KEY!
+const publicKey = process.env.NEXT_PUBLIC_IMAGEKIT_PUBLIC_KEY!
 const endpoint = (process.env.NEXT_PUBLIC_IMAGEKIT_URL_ENDPOINT ?? "").replace(/\/$/, "")
 
 // One browser upload: token, expire and signature (valid 30 min) plus the public key upload() needs
