@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Suspense } from "react"
-import { CalendarPlus, Clock, DollarSign, Trash2, Video } from "lucide-react"
+import { CalendarPlus, Clock, IndianRupee, Trash2, Video } from "lucide-react"
 import { deleteSlot } from "@/app/actions/slots"
 import { ActionForm, SubmitButton } from "@/components/action-form"
 import { EmptyState } from "@/components/empty-state"
@@ -46,7 +46,7 @@ async function Slots() {
                 <dd className="font-medium">60 min</dd>
               </div>
               <div className="flex items-center justify-between">
-                <dt className="flex items-center gap-2 text-muted-foreground"><DollarSign className="size-4" /> Price</dt>
+                <dt className="flex items-center gap-2 text-muted-foreground"><IndianRupee className="size-4" /> Price</dt>
                 <dd className="font-medium">{money(me.sessionPriceCents ?? 0)}</dd>
               </div>
             </dl>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Suspense } from "react"
-import { CalendarDays, DollarSign, Film, Plus, Receipt, Star, Video } from "lucide-react"
+import { CalendarDays, Film, IndianRupee, Plus, Receipt, Star, Video } from "lucide-react"
 import { ProgramCover } from "@/components/cards"
 import { LiveFeed, LiveSales, LiveSalesCount, LiveStatus, LiveTotal } from "@/components/live-sales"
 import { LocalTime } from "@/components/local-time"
@@ -39,7 +39,7 @@ async function Overview() {
   const next = sessions[0]
 
   const stats = [
-    { label: "Total earnings", value: <LiveTotal />, note: "Gross, all time · updates live", icon: DollarSign },
+    { label: "Total earnings", value: <LiveTotal />, note: "Gross, all time · updates live", icon: IndianRupee },
     { label: "Sales", value: <LiveSalesCount />, note: "Programs and sessions", icon: Receipt },
     {
       label: "Upcoming sessions",

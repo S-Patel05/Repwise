@@ -13,7 +13,7 @@ const trainerFields = z.object({
   headline: z.string().trim().min(3, "Add a headline").max(80, "Keep the headline under 80 characters"),
   bio: z.string().trim().min(20, "Write a bio of at least 20 characters").max(1000),
   specialties: z.array(z.enum(specialties.map((s) => s.slug))).min(1, "Pick at least one specialty"),
-  price: z.coerce.number().int().min(10, "Session price must be at least $10").max(1000, "Session price must be $1,000 or less"),
+  price: z.coerce.number().int().min(10, "Session price must be at least ₹10").max(1000, "Session price must be ₹1,000 or less"),
 })
 
 // The ImageKit path of an onboarding upload (hidden input); without one we keep the Google photo

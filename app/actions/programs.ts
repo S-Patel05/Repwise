@@ -15,7 +15,7 @@ const programInput = z
   .object({
     title: z.string().trim().min(3, "Give the program a title of at least 3 characters").max(80, "Keep the title under 80 characters"),
     description: z.string().trim().min(10, "Write a description of at least 10 characters").max(2000),
-    price: z.coerce.number().min(1, "Price must be at least $1").max(1000, "Price must be $1,000 or less"),
+    price: z.coerce.number().min(1, "Price must be at least ₹1").max(1000, "Price must be ₹1,000 or less"),
   })
   .transform(({ price, ...rest }) => ({ ...rest, priceCents: Math.round(price * 100) }))
 

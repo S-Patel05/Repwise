@@ -67,9 +67,9 @@ function DetailsFields({ program }: { program?: Program }) {
       <div className="grid gap-2 sm:max-w-xs">
         <Label htmlFor="price">Price</Label>
         <div className="flex h-10 items-center rounded-lg border border-input px-3 focus-within:ring-3 focus-within:ring-ring/50 dark:bg-input/30">
-          <span className="text-muted-foreground">$</span>
+          <span className="text-muted-foreground">₹</span>
           <input id="price" name="price" type="number" required min={1} max={1000} step={1} defaultValue={program && program.priceCents / 100} placeholder="49" className="w-full bg-transparent px-2 text-sm outline-none" />
-          <span className="text-xs text-muted-foreground">USD</span>
+          <span className="text-xs text-muted-foreground">INR</span>
         </div>
       </div>
     </div>

@@ -18,10 +18,11 @@ export const imageUrl = (src: string, transformation: Transformation[] = []) =>
 export const avatarUrl = (src: string | null | undefined) =>
   src ? imageUrl(src, [{ width: 80, height: 80, focus: "face", radius: "max" }]) : undefined
 
+// Amounts are stored as integer minor units (cents) in the database and Stripe; only the display currency is INR.
 export const money = (cents: number) =>
-  new Intl.NumberFormat("en-US", {
+  new Intl.NumberFormat("en-IN", {
     style: "currency",
-    currency: "USD",
+    currency: "INR",
     maximumFractionDigits: cents % 100 ? 2 : 0,
   }).format(cents / 100)
 
