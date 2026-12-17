@@ -15,7 +15,9 @@ export const auth = createNeonAuth({
 export const getUser = cache(async () => {
   // Stop prerendering here; otherwise the SDK catches the prerender's cookies() bailout and logs it as an error
   await connection()
-  const { data } = await auth.getSession()
+  const { data } = await auth.getSession({
+  query: { disableRefresh: "true" },
+})
   if (!data?.user) return null
   const [profile] = await db.select().from(profiles).where(eq(profiles.userId, data.user.id))
   const { id, name, email, image } = data.user
